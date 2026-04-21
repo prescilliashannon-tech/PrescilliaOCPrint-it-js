@@ -43,7 +43,7 @@ let currentSlide = 0;
 
 function updateCarousel() {
 	bannerImg.src = `./assets/images/slideshow/${slides[currentSlide].image}`;
-	bannerText.innerHTML = slides[currentSlide].tagLine
+	bannerText.innerHTML = slides[currentSlide].tagLine;
 }
 
 arrowRight.addEventListener("click", () => {
