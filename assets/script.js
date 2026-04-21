@@ -20,7 +20,7 @@ const slides = [
 // Sélection du conteneur des dots
 const dotsContainer = document.querySelector(".dots");
 
-// Génération dynamique des dots
+// Génération dynamique des dots.
 slides.forEach((slide, index) => {
     const dot = document.createElement("div");
     dot.classList.add("dot");
